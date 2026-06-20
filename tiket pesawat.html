@@ -1,0 +1,393 @@
+<!--
+DOCTYPE digunakan untuk memberi tahu browser bahasa dokumen ini menggunakan HTML5
+Ini penting agar browser merender halaman dengan standar terbaru
+-->
+<!DOCTYPE html>
+
+<!--
+Elemen root dari HTML, semua konten harus berada di dalam tag <html>
+Atribut lang="id" (disarankan) untuk memberi tahu bahasa halaman (aksesibilitas & SEO)
+-->
+<html lang="id">
+
+<!-- ==================== BAGIAN HEAD ===================== -->
+<head>
+    <!-- 
+    Metadata dasar halaman web 
+    Tidak ditampilkan langsung ke user, tapi penting untuk browser dan mesin pencari
+    -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman yang tampil di tab browser -->
+        <title>
+           Pemesanan Tiket Pesawat - Travel
+        </title>
+    <!-- Link Untuk Akses Ke CSS, Icon dan JavaScript -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="tiket pesawat.css">
+</head>
+
+
+<!-- ======================== BAGIAN BODY ===================== -->
+<!-- ============= Semua Konten Yang Terlihat Oleh Pengguna Ada Di Dalam <Body> ============ -->
+<body>
+<!-- ===================== BAGIAN HEADER =================== -->
+<header>
+    <!-- ============ Bagian Icon Logo dan Navigasi ========== -->
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-navbar">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-suitcase-fill"></i>
+                <span class="brand-text text-white">Travel</span>
+            </a>
+            <ul class="nav nav m-0 p-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Wisata</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ============== Bagian Banner ============= -->
+    <div class="hero-banner">
+        <img src="images/pesawat 1.png">
+            <div class="banner-center">
+                <h1>Pemesanan Tiket Pesawat</h1>
+            </div>
+            <!-- ================ Bagian Form Pencaharian ================ -->
+            <div class="form-container">
+                <div class="search-wrapper">
+                    <span class="label-item">Asal</span>
+                    <span class="label-item">Tujuan</span>
+                    <span class="label-item">Check-in</span>
+                    <span class="label-item">Check-Out</span>
+                </div>
+                <div class="form-tiket">
+                    <div class="input-section">
+                        <input type="text" class="form-control" list="Kota-Asal" id="Pilih Kota Asal" placeholder="Pilih Kota Asal">
+                            <datalist id="Kota-Asal">
+                                    <option value="Ambon">
+                                        <option value="Balik Papan">
+                                            <option value="Banda Aceh">
+                                                <option value="Bandar Lampung">
+                                                    <option value="Bandung">
+                                                        <option value="Banjarmasin">
+                                                            <option value="Banyuwangi">
+                                                                <option value="Batam">
+                                                                    <option vallue="Bau-Bau">
+                                                                        <option value="Bengkulu ">
+                                                                            <option value="Berau">
+                                                                                <option value="Biak">
+                                                                                    <option value="Bima">
+                                                                                        <option value="Denpasar">
+                                                                                            <option value="Gorontalo">
+                                                                                                <option value="Jakarta">
+                                                                                                    <option value="Jambi">
+                                                                                                        <option value="Jayapura">
+                                                                                                            <option value="Kendari">
+                                                                                                                <option value="Ketapang">
+                                                                                                                    <option value="Labuan Bajo">
+                                                                                                                        <option value="Lhokseumawe">
+                                                                                                                            <option value="Lombok Tengah">
+                                                                                                                                <option value="Luwuk">
+                                                                                                                                    <option value="Madiun">
+                                                                                                                                        <option value="Majalengka">
+                                                                                                                                            <option value="Makassar">
+                                                                                                                                                <option value="Malang">
+                                                                                                                                                    <option value="Manado">
+                                                                                                                                                        <option value="Manokwari">
+                                                                                                                                                            <option value="Mataram">
+                                                                                                                                                                <option value="Medan">
+                                                                                                                                                                    <option value="Merauke">
+                                                                                                                                                                        <option value="Meulaboh">
+                                                                                                                                                                            <option value="Padang">
+                                                                                                                                                                                <option value="Palangkaraya">
+                                                                                                                                                                                    <option value="Palembang">
+                                                                                                                                                                                        <option value="Palu">
+                                                                                                                                                                                            <option value="Pangkal Pinang">
+                                                                                                                                                                                                <option value="Paniai">
+                                                                                                                                                                                                    <option value="Pekanbaru">
+                                                                                                                                                                                                        <option value="Pontianak">
+                                                                                                                                                                                                            <option value="Sabanag">
+                                                                                                                                                                                                                <option value="Samarinda">
+                                                                                                                                                                                                                    <option value="Sampit">
+                                                                                                                                                                                                                        <option value="Semarang">
+                                                                                                                                                                                                                            <opttin value="Sibolga">
+                                                                                                                                                                                                                                <option value="Singkawang">
+                                                                                                                                                                                                                                    <option value="Sorong">
+                                                                                                                                                                                                                                        <option value="Surakarta">
+                                                                                                                                                                                                                                            <option value="Surabaya">
+                                                                                                                                                                                                                                                <option value="Tangerang">
+                                                                                                                                                                                                                                                    <option value="Tanjung Pandan">
+                                                                                                                                                                                                                                                        <option value="Tanjung Pinang">
+                                                                                                                                                                                                                                                            <option value="Tarakan">
+                                                                                                                                                                                                                                                                <option value="Ternate">
+                                                                                                                                                                                                                                                                    <option value="Timika">
+                                                                                                                                                                                                                                                                        <option value="Tomohon">
+                                                                                                                                                                                                                                                                            <option value="Yogyakarta">
+                            </datalist>
+                    </div>
+                    <div class="garis-pembatas"></div>
+                        <div class="input-section">
+                                <input type="text" class="form-control" list="Kota-Tujuan" id="Pilih Kota Tujuan" placeholder="Pilih Kota Tujuan">
+                                <datalist id="Kota-Tujuan">
+                                        <option value="Ambon">
+                                            <option value="Balik Papan">
+                                                <option value="Banda Aceh">
+                                                    <option value="Bandar Lampung">
+                                                        <option value="Bandung">
+                                                            <option value="Banjarmasin">
+                                                                <option value="Banyuwangi">
+                                                                    <option value="Batam">
+                                                                        <option vallue="Bau-Bau">
+                                                                            <option value="Bengkulu ">
+                                                                                <option value="Berau">
+                                                                                    <option value="Biak">
+                                                                                        <option value="Bima">
+                                                                                            <option value="Denpasar">
+                                                                                                <option value="Gorontalo">
+                                                                                                    <option value="Jakarta">
+                                                                                                        <option value="Jambi">
+                                                                                                            <option value="Jayapura">
+                                                                                                                <option value="Kendari">
+                                                                                                                    <option value="Ketapang">
+                                                                                                                        <option value="Labuan Bajo">
+                                                                                                                            <option value="Lhokseumawe">
+                                                                                                                                <option value="Lombok Tengah">
+                                                                                                                                    <option value="Luwuk">
+                                                                                                                                        <option value="Madiun">
+                                                                                                                                            <option value="Majalengka">
+                                                                                                                                                <option value="Makassar">
+                                                                                                                                                    <option value="Malang">
+                                                                                                                                                        <option value="Manado">
+                                                                                                                                                            <option value="Manokwari">
+                                                                                                                                                                <option value="Mataram">
+                                                                                                                                                                    <option value="Medan">
+                                                                                                                                                                        <option value="Merauke">
+                                                                                                                                                                            <option value="Meulaboh">
+                                                                                                                                                                                <option value="Padang">
+                                                                                                                                                                                    <option value="Palangkaraya">
+                                                                                                                                                                                        <option value="Palembang">
+                                                                                                                                                                                            <option value="Palu">
+                                                                                                                                                                                                <option value="Pangkal Pinang">
+                                                                                                                                                                                                    <option value="Paniai">
+                                                                                                                                                                                                        <option value="Pekanbaru">
+                                                                                                                                                                                                            <option value="Pontianak">
+                                                                                                                                                                                                                <option value="Sabanag">
+                                                                                                                                                                                                                    <option value="Samarinda">
+                                                                                                                                                                                                                        <option value="Sampit">
+                                                                                                                                                                                                                            <option value="Semarang">
+                                                                                                                                                                                                                                <opttin value="Sibolga">
+                                                                                                                                                                                                                                    <option value="Singkawang">
+                                                                                                                                                                                                                                        <option value="Sorong">
+                                                                                                                                                                                                                                            <option value="Surakarta">
+                                                                                                                                                                                                                                                <option value="Surabaya">
+                                                                                                                                                                                                                                                    <option value="Tangerang">
+                                                                                                                                                                                                                                                        <option value="Tanjung Pandan">
+                                                                                                                                                                                                                                                            <option value="Tanjung Pinang">
+                                                                                                                                                                                                                                                                <option value="Tarakan">
+                                                                                                                                                                                                                                                                    <option value="Ternate">
+                                                                                                                                                                                                                                                                        <option value="Timika">
+                                                                                                                                                                                                                                                                            <option value="Tomohon">
+                                                                                                                                                                                                                                                                                <option value="Yogyakarta">
+                        </div>
+                    </div>
+                                </datalist>
+                                <div class="garis-pembatas"></div>
+                                    <div class="input-section">
+                                        <input type="date" class="form-control input-tanggal" arial-label="Tanggal Check-in">
+                                    </div>
+                                    <div class="garis-pembatas"></div>
+                                    <div class="input-section">
+                                        <input type="date" class="form-control input-tanggal" arial-label="Tanggal Check-Out">
+                                    </div>
+                                    <div class="garis-pembatas"></div>
+                                    <div class="input-section-dropdown">
+                                        <input type="text" id="totalpenumpang" placeholder="1 Dewasa, Ekonomi" class="form-control"  style="cursor: pointer;">
+                                        <datalist id="totalpenumpang">
+                                            <option value="Ekonomi">
+                                                <option value="Premium Ekonomi">
+                                                    <option value="Bisnis">
+                                                        <option value="First Class">
+                                        </datalist>
+                                    </div>
+                                    <div class="dropdown-menu p-4 kotak-penumpang-popup" aria-labelledby="pemicupenumpang">
+                                        <div class="item-penumpang-row mb-3">
+                                            <div class="info-penumpang">
+                                                <span class="titel-kategori">
+                                                    <i class="bi bi-person-fill me-2">Dewasa</i>
+                                                </span>
+                                                <span class="sub-kategori">12 tahun atau lebih</span>
+                                            </div>
+                                            <div class="control-jumlah">
+                                                <button type="button" class="btn-hitung" onlick="ubahJumlah('dewasa', -1)">-</button>
+                                                <span id="angka-dewasa" class="angka-jumlah">1</span>
+                                                <button type="button" class="btn-hitung" onclick="ubahJumlah('dewasa', 1)">+</button>
+                                            </div>
+                                        </div>
+                                        <div class="text-center">
+                                            <button type="button" class="btn-selesai-penumpang" data-bs-toggle="dropdown">Selesai</button>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn-lup-submit" aria-label="Cari Penerbangan">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </div>
+                </div>
+            </div>
+    </div>
+</header>
+
+<!-- ============================= BAGIAN MAIN ======================= -->
+<main>
+    <!-- Pembungkus Semua Tombol Navigasi -->
+    <div class="d-flex justify-content-center">
+        <ul class="container-nav">
+            <!-- Bagian Tombol Pemesanan Tiket Pesawat -->
+            <a class="btn btn-white border active" href="#" role="button">
+                <i class="bi-airplane-fill"></i>
+                Tiket Pesawat 
+            </a>
+            <!-- Tombol Pembelian Tiket Transportasi-->
+            <a class="btn btn-white border active" href="#" role="button">
+                <i class="bi-bus-front-fill"></i>
+                Transportasi
+            </a>
+            <!-- TombolPembelian Tiket Kereta Api-->
+            <a class="btn btn-white border active" href="#" role="button">
+                <i class="bi bi-train-freight-front-fill"></i>
+                Tiket Kereta Api
+            </a>
+            <!-- Tombol Untuk Sewa Mobil -->
+            <a class="btn btn-white border active" href="#" role="button">
+                <i class="bi bi-bus-front-fill"></i>
+                Sewa Mobil
+            </a>
+            <!-- Tombol Untuk Booking Hotel -->
+            <a class="btn btn-white border active" href="#" role="button">
+                <i class="bi bi-building-fill"></i> 
+                Hotel
+            </a>
+        </ul>
+    </div>
+        <nav>
+             <div class="container my-2">
+                        <div class="container-card">
+                            <div class="justify-content-center g-4">
+                            <div class="row row-cols-3 row g-4">
+                                <div class="col-md-6 ">
+                                    <div class="card 1" style="width: 28rem;">
+                                        <img src="images/lion air.png" class="card-img-bot" alt="">
+                                        <div class="card-body">
+                                            <h6 class="card-title">Sumatera Utara - Jakarta</h6>
+                                                <p class="card-text text-primary">Rp. 1.500.000</p>
+                                                <p class="card-text text-primary">Lion Air</p>
+                                                <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 sm-2">
+                                    <div class="card 1" style="width: 28rem;">
+                                        <img src="images/batik air.png" class="card-img-bot" alt="">
+                                        <div class="card-body">
+                                            <h6 class="card-title">Jakarta - Bali</h6>
+                                                <p class="card-text text-primary">Rp. 1.300.000</p>
+                                                <p class="card-text text-primary">Batik Air</p>
+                                                <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 sm-2">
+                                    <div class="card 1" style="width: 28rem;">
+                                        <img src="images/citilink.png" class="card-img-bot" alt="">
+                                        <div class="card-body">
+                                            <h6 class="card-title">Bali - Surabaya</h6>
+                                                <p class="card-text text-primary">Rp. 800.000</p>
+                                                <p class="card-text text-primary">Citilink</p>
+                                                <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="col-md-6 sm-2">
+                                    <div class="card 1" style="width: 28rem;">
+                                        <img src="images/super air jet.png" class="card-img-bot" alt="">
+                                        <div class="card-body">
+                                            <h6 class="card-title">Aceh - Jakarta</h6>
+                                                <p class="card-text text-primary">Rp. 2.500.000</p>
+                                                <p class="card-text text-primary">Super Air Jet</p>
+                                                <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+        </nav>
+    </div>
+</main>
+<!-- =============== BAGIAN FOOTER =============-->
+<footer class="container-footer">
+    <div class="d-flex justify-content-around">
+        <div class="footer-box-1">
+            <h3 class="card-title text-center">Tentang Kami</h3>
+                <p class="card-text text-center">Kami menyediakan <br> layanan perjalanan wisata </br> di Indonesia</p>
+        </div>
+    </div>
+    <div class="footer-box-2">
+        <h3 class="card-title text-center">Layanan</h3>
+        <ul>
+            <p>
+                <li>Tiket Pesawat</li>
+                <li>Transportasi</li>
+                <li>Hotel</li>
+                <li>Sewa Mobil</li>
+                <li>Tiket Kereta Api</li>
+            </p>
+        </ul>
+    </div>
+    <div class="footer-box-3">
+        <h3 class="card-title text-start">Kontak</h3>
+        <div class="kontak-item">
+            <i class="bi bi-whatsapp" style="font-size: 25px;"></i>
+            <span>0812 3456 7890</span>
+        </div>
+        <div class="kontak-item">
+            <i class="bi bi-envelope-fill" style="font-size: 25px;"></i>
+            <span>Travel@gmail.com</span>
+        </div>
+    </div>
+    <div class="footer-box sosial-box">
+        <div class="tiktok">
+            <i class="bi bi-tiktok" style="font-size: 25px; color: text-dark;"></i>
+        </div>
+        <div class="instagram">
+            <i class="bi bi-instagram" style="font-size: 25px; color: text-dark;"></i>
+        </div>
+        <div class="witter-x">
+            <i class="bi bi-twitter-x" style="font-size: 25px; color: text-dark;"></i>
+        </div>
+        <div class="facebook">
+            <i class="bi bi-facebook" style="font-size: 25px; color: text-dark;"></i>
+         </div>
+    </div>
+    <div class="Copyright">
+        Copyright © 2026 Travel. All right reserved
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="JavaScript" href="min.js">
+</footer>
+</body>
+</html>
+
+
+

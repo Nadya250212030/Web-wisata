@@ -1,0 +1,335 @@
+/* bagian Menu */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body-wisata{
+    background-color:#f1f1f1;
+    overflow-x: hidden;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+.container-navbar{
+    background-color: #004554;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* posisinya ditengah vertikal */
+    padding: 10px ;
+    gap: 15px;
+    flex-wrap: nowrap;
+    position: relative;
+    padding: 0 20px;
+}
+
+.navbar-brand{
+    color: white;
+    font-weight: bold;
+    font-size: 1.4rem;
+    display: flex;
+    gap: 5px; /* jarak antar tombol */
+    padding:10px 10px 10px;
+    align-items: center;
+}
+.hero-banner{
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+}
+.hero-banner img{
+    width:100%;
+    height: 60vh;
+    object-fit: cover;
+    display: block;
+}
+.hero-banner .banner-center{
+    position: absolute; /* agar melayang ke atas gambar */
+    top: 40%; /* teks agak ke atas */
+    left:50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center; 
+    width: 100%;
+    font-size: 50px;
+    font-weight: bold;
+}
+.garis-pembatas{
+    width: 2px;
+    height: 22px;
+    background-color: #004554;
+    margin: 0 10px;
+}
+.form-container {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%) ;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+.search-wrapper {
+    display: flex;
+    width: 100%;
+    padding-left: 15px;
+    margin-bottom: 5px;
+}
+.label-item{
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    width: 20%;
+}
+.kotak-tiket {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    background-color: white;
+    border: 3px ;
+    border-radius: 5px;
+    padding: 4px 10px;
+    width: 100%;
+}
+.input-section{
+    flex: 1  ;
+    display: flex;
+    align-items: center;
+}
+.input-section .form-control{
+    border: none ;
+    outline: none ;
+    background: transparent ;
+    font-size: 15px;
+    color: #b8d3e8 ;
+    padding: 5px 10px ;
+    width: 100%;
+}
+.input-section-dropdown{
+    flex: 1.3;
+    justify-content: space-between;
+}
+.input-tanggal{
+    color: #b8d3e8;
+    cursor: pointer;
+}
+.btn-lup-submit{
+    background: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+}
+.btn-lup-submit i{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.kotak-penumpang-popup{
+    width: 350px;
+    border-radius: 16px;
+    border: none;
+    padding: 25px;
+    margin-top: 15px;
+}
+.item-penumpang-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.info-penumpang{
+    display: flex;
+    flex-direction: column;
+}
+.titel-kategori{
+    font-size: 15px;
+    align-items: center;
+    gap: 15px;
+}
+.sub-kategori{
+    font-size: 13px;
+    color: #a9a5a5; 
+}
+
+/*Tombol Bulat Tambah Kurang (+/-) */
+.btn-hitung{
+    width: 36PX;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    background-color: #b8d3e8;
+    color: #a9a5a5;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.angka-jumlah{
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+.btn-selesai-penumpang{
+    background-color: #004554;
+    color: #b8d3e8;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    width: 100%;
+}
+.style-pemicu-dropdown{
+    display: flex;
+    align-items: center;
+}
+.kontrol-jumlah{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.container-nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* jarak antar tombol */
+    list-style: none;
+    flex-wrap: wrap;
+    margin-top: -20px; /* agar btn tiket pesawat dan lainnya naik ke atas*/
+    position: relative;
+    z-index: 10;
+    padding: 0 15px;
+}
+.container-nav .btn{
+   display: flex; 
+   flex-wrap: wrap;
+   color: #004554;
+   justify-content: center; /* navigasinya berada di tengah horizontal*/
+   align-items: center; /* ikon dan teks sejajar */
+   gap: 8px; /* jarak antara ikon dan teks */
+   background: white; /* warna background pada button */
+   margin-bottom: 30px;
+   padding: 5px 80px;
+   border: 4px solid #b8d3e8;
+   border-radius: 20px; /* lengkungan pada tombol */
+}
+.card{
+    width: 100%;
+    border: 1px solid #a9a5a5;
+    border-radius: 8px; /*lengkungan pada card */
+    overflow: hidden;
+    background:#e9f1f6; /*warna pada card */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.card img{
+    width: 100%;
+    height: 150px; /* ajar tinggi gambar sama semua */
+    object-fit: cover; /* agar gambar tidak merusak proporsi yang lain */
+}
+.card-body{
+    padding: 10px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-grow: 1;
+}
+.card-title{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+    font-weight: bold;
+    gap: 4px;
+}
+.card-text{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 18px;
+}
+.card .btn{
+    position: absolute;
+    right: 15px; /* tombol berada di kanan*/
+    bottom: 15px; /* tombol berada di bawah */
+    width: auto;
+    background-color: #b8d3e8; /* backround warna pada tombol */
+    border-radius:  4px;
+    font-weight: 600;
+}
+.container-footer{
+    background-color: #004554; /* warna pada background footer */
+    color: white; /* warna font: putih*/
+    padding:40px 50px; 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-around; /* mengantur jarak antar kolom secara merata */
+    align-items: flex-start;
+    width: 100%;
+    height: auto;
+}
+.footer-box {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer-box h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+}
+.footer-box ul {
+    padding-left: 20px;
+    margin: 0;
+}
+.footer-box li {
+    margin-bottom: 8px;
+    text-align: left;
+}
+.footer-box-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.kontak-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.footer-box p svg {
+    margin-right: 8px;
+    vertical-align: middle;
+    font-size: 24px;
+}
+
+.footer-box.sosial-box{
+    display: flex;
+    flex-direction: row; /* ikon sosial media berbaris ke samping */
+    gap: 15px;
+    align-items: center;
+    padding-top: 40px;
+}
+.Copyright{
+    width: 100%;
+    text-align: center;
+    margin-top:  30px;
+    padding-top: 15px;
+}

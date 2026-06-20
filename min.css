@@ -1,0 +1,214 @@
+/* ============================ IMPOR IKON ======================== */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"); /* Memanggil Ikon Bootstrap */
+
+
+/* =================================== RESET & GLOBAL ================================= */
+/*
+Selector * (universal slelector)  digunakan untuk semua elemen HTML
+box-sizing; border-box sangat penting:
+- width/height akan menghitung padding + border
+- mempermudah perhitungan layout
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Bagian Body */
+.body-wisata{
+    background-color:#f1f1f1; /* warna background */
+    overflow-x: hidden; /* Agar tidak bisa scroll ke kiri kanan */
+    width: 100%; /* lebar halaman */
+    font-family: Arial, sans-serif; /* font yang digunakan  */
+}
+
+/* Pembungkus Navbar */
+.container-navbar{
+    background-color: #004554; /* warna background */
+    width: 100%; /* lebar halaman */
+    display: flex; /* flexbox */
+    justify-content: space-between; /* memberi jarak antara logo dan text */
+    align-items: center; /* posisinya ditengah vertikal */
+    padding: 10px ; /* jarak isi dan border */
+    gap: 15px; /* jarak */
+    flex-wrap: nowrap; /* elemen tidak turun */
+    position: relative; /* titik acuan */
+    padding: 0 20px; /* jarak isi dan border */
+}
+/* Judul pada Bagian Menu */
+.navbar-brand{
+    color: white; /* warna text putih */
+    font-weight: bold; /* font tebal */
+    font-size: 1.4rem; /* ukuran font */
+    display: flex; /* flexbox */
+    gap: 5px; /* jarak antar tombol */
+    padding:10px 10px 10px; /* jarak isi dan border */
+    align-items: center;  /* posisinya ditengah vertikal */
+}
+.hero-banner{
+    width: 100%; /* lebar halaman penuh */
+    position: relative; /* titik acuan */
+    display: flex; /* flexbox */
+    align-items: center;  /* posisinya ditengah vertikal */
+    overflow: hidden;
+}
+/* gambar */
+.hero-banner img{
+    width:100%; 
+    object-fit: cover; /* menyesuaikan ukuran */
+    display: block; /* menghilangkan spasi bawaan pada gambar */
+    margin: 0; /* menghapus margin */
+    padding: 0; /* menghapus padding */
+}
+.hero-banner .banner-center{
+    position: absolute;
+    top: 100%;
+    left:50%;
+    transform: translate(-50%, -500%);
+    color: white;
+    text-align: center; 
+    width: 100%;
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.container-nav{
+    display: flex; /* flexbox */
+    justify-content: center;
+    gap: 10px; /* jarak antar tombol */
+    list-style: none; /* menghilangkan buletan list */
+    flex-wrap: wrap; /* tombol turun jika layar mengecil */
+    margin-top: -20px; /* agar btn tiket pesawat dan lainnya naik ke atas*/
+    position: relative; /* posisi menjadi titik acuan */
+    z-index: 10;  /* menu berada didepan */
+    padding: 0 15px; /* jarak isi dan border */
+}
+.container-nav .btn{
+   display: flex; /* flexbox */
+   flex-wrap: wrap; /* tombol turun jika layar kecil */
+   color: #004554; /* warna pada text */
+   justify-content: center; /* navigasinya berada di tengah horizontal*/
+   align-items: center; /* ikon dan teks sejajar */
+   gap: 8px; /* jarak antara ikon dan teks */
+   background: white; /* warna background pada button */
+   margin-bottom: 30px;
+   padding: 5px 80px; /* jarak isi dan border */
+   border: 4px solid #b8d3e8 !important;
+   border-radius: 20px; /* lengkungan pada tombol */
+}
+
+.d-flex.align-items-center {
+    justify-content: space-between; /* agar teks "Destinasi Wisata" dan "Lihat semua >" berada di tengah*/
+}
+.ms-end {
+    margin-left: auto;
+}
+.card{
+    width: 100%;
+    border: 1px solid #a9a5a5;
+    border-radius: 8px; /*lengkungan pada card */
+    overflow: hidden;
+    background:#e9f1f6; /*warna pada card */
+    display: flex; /* flexbox */
+    flex-direction: column;
+}
+.card img{
+    width: 100%; 
+    height: 150px; /* ajar tinggi gambar sama semua */
+    object-fit: cover; /* agar gambar tidak merusak proporsi yang lain */
+}
+.card-body{
+    padding: 10px; /* jarak isi dan border */
+    position: relative;
+    display: flex; /* flexbox */
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-grow: 1;
+}
+.card-title{
+    display: flex; /* flexbox */
+    flex-direction: column;
+    margin-bottom: 5px;
+    font-weight: bold; /* font tebal */
+    gap: 4px;
+}
+.card-text{
+    display: flex; /* flexbox */
+    flex-direction: column;
+    margin-bottom: 5px;
+    text-align: left; /* text berada di kiri */
+    font-size: 18px; /* ukuran font */
+}
+.card .btn{
+    position: absolute;
+    right: 15px; /* tombol berada di kanan*/
+    bottom: 15px; /* tombol berada di bawah */
+    width: auto;
+    background-color: #b8d3e8; /* backround warna pada tombol */
+    border-radius:  4px;
+    font-weight: 600; 
+}
+.container-footer{
+    background-color: #004554; /* warna pada background footer */
+    color: white; /* warna font: putih*/
+    padding:40px 50px;  /* jarak isi dan border */
+    display: flex; /* flexbox */
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-around; /* mengantur jarak antar kolom secara merata */
+    align-items: flex-start;
+    width: 100%;
+    height: auto; 
+}
+.footer-box {
+    width: 250px; /* ukuran footer */
+    display: flex; /* flexbox */
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer-box h3 {
+    margin-bottom: 8px;
+    font-size: 20px; /* ukuran font */
+    font-weight: bold; /* text tebal */
+    text-align: left; /* text berada di kiri */
+    width: 100%;
+}
+.footer-box ul {
+    padding-left: 20px; /* jarak didalam elemen disisi kiri */
+    margin: 0; /* menghapus margin */
+}
+.footer-box li {
+    margin-bottom: 8px;
+    text-align: left; /* text berada di kiri */
+}
+.footer-box-1 {
+    display: flex; /* flexbox */
+    flex-direction: column;
+    align-items: flex-start;
+}
+.kontak-item {
+    display: flex; /* flexbox */
+    align-items: center;
+    gap: 10px;
+}
+.footer-box p svg {
+    margin-right: 8px;
+    vertical-align: middle;
+    font-size: 24px;
+}
+
+.footer-box.sosial-box{
+    display: flex; /* flexbox */
+    flex-direction: row; /* ikon sosial media berbaris ke samping */
+    gap: 15px;
+    align-items: center;
+    padding-top: 40px;
+}
+.Copyright {
+    width: 100%;
+    text-align: center;
+    margin-top:  30px;
+    padding-top: 15px;
+}

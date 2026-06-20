@@ -1,0 +1,310 @@
+<!--
+DOCTYPE digunakan untuk memberi tahu browser bahasa dokumen ini menggunakan HTML5
+Ini penting agar browser merender halaman dengan standar terbaru
+-->
+<!DOCTYPE html>
+
+<!--
+Elemen root dari HTML, semua konten harus berada di dalam tag <html>
+Atribut lang="id" (disarankan) untuk memberi tahu bahasa halaman (aksesibilitas & SEO)
+-->
+<html lang="id">
+
+<!-- ==================== BAGIAN HEADER ===================== -->
+<head>
+    <!-- 
+    Metadata dasar halaman web 
+    Tidak ditampilkan langsung ke user, tapi penting untuk browser dan mesin pencari
+    -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman yang tampil di tab browser -->
+        <title>
+            Transportasi - Travel
+        </title>
+    <!-- Link Untuk Akses Ke CSS dan JavaScript -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+ <link rel="stylesheet" href="https://jsdelivr.net">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+     <!-- 
+        Menghubungkan file CSS eksternal 
+        rel="stylesheet" artinya file ini adalah stylesheet
+        href menunjuk lokasi file CSS
+        -->
+<link rel="stylesheet" href="transportasi.css">
+</head>
+<!-- ======================== BODY ===================== -->
+<!-- ============= Semua Konten Yang Terlihat Oleh Pengguna Ada Di Dalam <Body> ============ -->
+<body class="menu">
+<!-- ===================== HEADER =================== -->
+ <!-- <header> adalah elemen semantic HTML5
+    digunakan untuk bagian atas halaman, biasanya berisi judul, logo, dan navigassi -->
+    <header>
+        <!-- ============ Bagian Icon Logo ========== -->
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-navbar">
+                <a class="navbar-brand" href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-suitcase-fill" viewBox="0 0 16 16">
+                        <path d="M6 .5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V3h1.5A1.5 1.5 0 0 1 13 4.5v9a1.5 1.5 0 0 1-1.004 1.416A1 1 0 1 1 10 15H6a1 1 0 1 1-1.997-.084A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3H6zM9 1H7v2h2zM6 5.5a.5.5 0 0 0-1 0v7a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 0 0-1 0v7a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 0 0-1 0v7a.5.5 0 0 0 1 0z"/>
+                    </svg><span class="brand-text text-white">Travel</span>
+                </a>
+                <ul class="nav nav m-0 p-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Wisata</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <div class="hero-banner">
+            <img src="images/bus12.jfif">
+                <div class="banner-center">
+                    <h1>Transportasi</h1>
+                </div>
+        </div>
+        <div class="search-container">
+            <div class="bus-form">
+                <div class="form-group">
+                    <label for="kota-asal">Kota Asal</label>
+                    <select id="kota-asal">
+                        <option value="">Pilih Asal Kota</option>
+                        <option value="Banda Aceh">Banda Aceh</option>
+                        <option value="Medan">Medan</option>
+                        <option value="Jakarta">Jakarta</option>
+                        <option value="Lampung">Lampung</option>
+                        <option value="Batam">Batam</option>
+                        <option value="Bandung">Bandung</option>
+                        <option value="Palembang">Palembang</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="kota-tujuan">Kota Tujuan</label>
+                    <select id="kota-tujuan">
+                        <option value="">Pilih Kota Tujuan</option>
+                        <option value="Banda Aceh">Banda Aceh</option>
+                        <option value="Medan">Medan</option>
+                        <option value="Jakarta">Jakarta</option>
+                        <option value="Lampung">Lampung</option>
+                        <option value="Batam">Batam</option>
+                        <option value="Bandung">Bandung</option>
+                        <option value="Palembang">Palembang</option>
+                    </select>
+                </div>
+                 <div class="form-group">
+                    <label for="jumlah-kursi">jumlah kursi</label>
+                    <select id="jumlah-kursi">
+                        <option value="1">1 Kursi</option>
+                        <option value="2">2 Kursi</option>
+                        <option value="3">3 Kursi</option>
+                        <option value="4">4 Kursi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="tanggal-berangkat">Tanggal</label>
+                    <input type="text" id="tanggal-berangkat" value="Kamis, 14 Mei 2026">
+                </div>
+                <div class="form-group btn-container">
+                    <button type="submit class="btn-cari-bus">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            </div>
+            </div>
+        </div>
+
+            </option>
+        </opiton>
+    </li>
+
+  </ul>
+</div>
+    </header>
+        <main>
+           <div class="d-flex justify-content-center">
+                <!-- Pembungkus dari menu navigasi -->
+                <ul class="container-nav">
+                    <a class="btn btn-white border active" href="#" role="button"> <!-- Tombol bagian Pemesanan Tiket Pesawat -->
+                        <i class="bi-airplane-fill"></i> <!-- Ikon Pesawat -->
+                        Tiket Pesawat 
+                    </a>
+
+                    <a class="btn btn-white border active" href="#" role="button"> <!-- Tombol bagian Pembelian Tiket Transportasi-->
+                       <i class="bi-bus-front-fill"></i> <!-- Ikon Bus-->
+                        Transportasi
+                    </a>
+
+                     <a class="btn btn-white border active" href="#" role="button"> <!-- Tombol bagian Pembelian Tiket Kereta Api-->
+                       <i class="bi bi-train-freight-front-fill"></i> <!-- Ikon Kereta Api -->
+                        Tiket Kereta Api
+                    </a>
+
+                    <a class="btn btn-white border active" href="#" role="button"> <!-- Tombol untuk Sewa Mobil-->
+                       <i class="bi bi-bus-front-fill"></i> <!-- Ikon Mobil -->
+                        Sewa Mobil
+                    </a>
+                     
+                    <a class="btn btn-white border active" href="#" role="button"> <!-- Tombol untuk Booking Hotel -->
+                        <i class="bi bi-building-fill"></i> <!-- Ikon Hotel-->
+                        Hotel
+                    </a>
+                </ul>
+            </div>
+                <nav>
+                    <div class="container my-2">
+                    <div class="container-card">
+                        <div class="card-right" style="max-width: 540px;">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="images/1.jfif" class="img-fluid rounded-start" alt="...">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h6 class="card-title">Trans Bus</h6>
+                                            <div class="bintang">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <div class="harga-kursi">
+                                        <p>Harga</p>
+                                        <p class="harga-kursi">Rp. 250.000 / kursi</p>
+                                        <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                            <div class="card-right" style="max-width: 540px;">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="images/2.jfif" class="img-fluid rounded-start" alt="...">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h6 class="card-title">PT. Sinar Jaya</h6>
+                                                <div class="bintang">⭐⭐⭐⭐⭐</div>
+                                        </div>
+                                        <div class="harga-kursi">
+                                            <p>Harga</p>
+                                            <p class="harga-kursi">Rp. 150.000 / kursi</p>
+                                            <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card right" style="max-width: 540px;">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="images/3.jfif" class="img-fluid rounded-start" alt="...">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h6 class="card-title">PT. Sinar Jaya</h6>
+                                                <div class="bintang">⭐⭐⭐⭐⭐</div>
+                                        </div>
+                                        <div class="harga-kursi">
+                                            <p>Harga</p>
+                                            <p class="harga-kursi">Rp. 150.000 / kursi</p>
+                                            <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-right" style="max-width: 540px;">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="images/4.jfif" class="img-fluid rounded-start" alt="...">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h6 class="card-title">PT. Sinar Jaya</h6>
+                                                <div class="bintang">⭐⭐⭐⭐⭐</div>
+                                        </div>
+                                        <div class="harga-kursi">
+                                            <p>Harga</p>
+                                            <p class="harga-kursi">Rp. 150.000 / kursi</p>
+                                            <a href="#" class="btn btn-white text-info-emphasis">Beli</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </nav>
+            </div>
+        </main>
+    <footer class="container-footer">
+        <!-- Digunakan agar ada jarak yang sejajar -->
+        <div class="d-flex justify-content-around">
+            <!-- Bagian box 1 -->
+            <div class="footer-box-1">
+                <h3 class="card-title text-center">Tentang Kami</h3> <!-- Judul kartu yang berada ditengah -->
+                    <p class="card-text text-center">Kami menyediakan <br> layanan perjalanan wisata </br> di Indonesia</p> <!-- Text yang berada ditengah -->
+                </div>
+            </div>
+            <div class="footer-box-2">
+                <h3 class="card-title text-center">Layanan</h3>
+                <!-- Daftar Layanan yang tersedia-->
+                <ul>
+                    <p>
+                        <!-- list layanan -->
+                        <li>Tiket Pesawat</li>
+                        <li>Transportasi</li>
+                        <li>Hotel</li>
+                        <li>Sewa Mobil</li>
+                        <li>Tiket Kereta Api</li>
+                    </p>
+                </ul>
+            </div>
+            <div class="footer-box-3">
+                <h3 class="card-title text-start">Kontak</h3> <!-- Judul berada kiri kotak-->
+                <div class="kontak-item">
+                    <i class="bi bi-whatsapp" style="font-size: 25px;"></i> <!-- Ikon WhatsApp dengan ukuran 25px -->
+                    <span>0812 3456 7890</span> <!-- No. HP -->
+                </div>
+                <div class="kontak-item">
+                    <i class="bi bi-envelope-fill" style="font-size: 25px;"></i>
+                    <span>Travel@gmail.com</span>
+                </div>
+            </div>
+            <div class="footer-box sosial-box">
+                <!-- Ikon Tiktok -->
+                <div class="tiktok">
+                   <i class="bi bi-tiktok" style="font-size: 25px; color: text-dark;"></i>
+                </div>
+                <!-- Ikon Instagram -->
+                <div class="instagram">
+                    <i class="bi bi-instagram" style="font-size: 25px; color: text-dark;"></i>
+                </div>
+                <!-- Ikon X -->
+                <div class="witter-x">
+                    <i class="bi bi-twitter-x" style="font-size: 25px; color: text-dark;"></i>
+                </div>
+                <!-- Ikon Facebook -->
+                <div class="facebook">
+                    <i class="bi bi-facebook" style="font-size: 25px; color: text-dark;"></i>
+                </div>
+                    </div>
+                    <!-- Copyright hak cipta website -->
+                <div class="Copyright">
+                    Copyright © 2026 Travel. All right reserved
+                </div>
+            </div>
+        </div>
+        <!-- Pemanggilan JS pada elemen Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+        <!-- Memanggil JS -->
+        <script src="JavaScript" href="min.js"></script>
+    </footer>
+</body>
+</html>
+
+
+
